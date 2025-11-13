@@ -1,5 +1,5 @@
-
 import React from "react";
+import "./globals.css";
 
 export default function RootLayout({
     children,
@@ -16,7 +16,7 @@ export default function RootLayout({
                 <link rel="stylesheet" href="/app-assets/css/general.css" />
 
             </head>
-            <body dir="rtl">{children}</body>
+            <body dir="rtl" className="bg-gray-100">{children}</body>
         </html>
     );
 }
